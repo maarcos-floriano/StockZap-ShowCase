@@ -1,0 +1,58 @@
+<svg width="1280" height="720" viewBox="0 0 1280 720" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="1280" height="720" fill="#101613"/>
+  <rect x="0" y="0" width="230" height="720" fill="#151b18"/>
+  <rect x="24" y="28" width="42" height="42" rx="12" fill="#21c47b"/>
+  <text x="36" y="56" fill="white" font-family="Inter, Arial" font-size="18" font-weight="700">SZ</text>
+  <text x="82" y="43" fill="#f5f7f3" font-family="Inter, Arial" font-size="22" font-weight="700">Stock<tspan fill="#21c47b">Zap</tspan></text>
+  <text x="82" y="66" fill="#9aa59d" font-family="Inter, Arial" font-size="12">Automacao operacional</text>
+  <rect x="18" y="118" width="194" height="40" rx="8" fill="#174b34"/>
+  <text x="52" y="143" fill="#ffffff" font-family="Inter, Arial" font-size="14">Dashboard</text>
+  <text x="52" y="195" fill="#9aa59d" font-family="Inter, Arial" font-size="14">Produtos</text>
+  <text x="52" y="240" fill="#9aa59d" font-family="Inter, Arial" font-size="14">Movimentacoes</text>
+  <text x="52" y="285" fill="#9aa59d" font-family="Inter, Arial" font-size="14">WhatsApp IA</text>
+  <text x="52" y="330" fill="#9aa59d" font-family="Inter, Arial" font-size="14">Billing</text>
+  <rect x="230" y="0" width="1050" height="720" fill="#f3f1ec"/>
+  <text x="270" y="64" fill="#121412" font-family="Inter, Arial" font-size="34" font-weight="800">Painel operacional</text>
+  <text x="270" y="92" fill="#6d766f" font-family="Inter, Arial" font-size="14">SaaS de automacao via WhatsApp, IA e workflows</text>
+  <g>
+    <rect x="270" y="130" width="220" height="110" rx="8" fill="white" stroke="#d7d2c8"/>
+    <text x="292" y="160" fill="#7d837e" font-family="Inter, Arial" font-size="12">PRODUTOS</text>
+    <text x="292" y="202" fill="#121412" font-family="Inter, Arial" font-size="34" font-weight="800">128</text>
+    <text x="292" y="224" fill="#546058" font-family="Inter, Arial" font-size="13">catalogo ativo</text>
+  </g>
+  <g>
+    <rect x="510" y="130" width="220" height="110" rx="8" fill="white" stroke="#d7d2c8"/>
+    <text x="532" y="160" fill="#7d837e" font-family="Inter, Arial" font-size="12">WHATSAPP IA</text>
+    <text x="532" y="202" fill="#121412" font-family="Inter, Arial" font-size="34" font-weight="800">842</text>
+    <text x="532" y="224" fill="#546058" font-family="Inter, Arial" font-size="13">mensagens no mes</text>
+  </g>
+  <g>
+    <rect x="750" y="130" width="220" height="110" rx="8" fill="white" stroke="#d7d2c8"/>
+    <text x="772" y="160" fill="#7d837e" font-family="Inter, Arial" font-size="12">ALERTAS</text>
+    <text x="772" y="202" fill="#121412" font-family="Inter, Arial" font-size="34" font-weight="800">7</text>
+    <text x="772" y="224" fill="#546058" font-family="Inter, Arial" font-size="13">pendencias abertas</text>
+  </g>
+  <g>
+    <rect x="990" y="130" width="220" height="110" rx="8" fill="white" stroke="#d7d2c8"/>
+    <text x="1012" y="160" fill="#7d837e" font-family="Inter, Arial" font-size="12">VALOR EM ESTOQUE</text>
+    <text x="1012" y="202" fill="#121412" font-family="Inter, Arial" font-size="30" font-weight="800">R$ 42k</text>
+    <text x="1012" y="224" fill="#546058" font-family="Inter, Arial" font-size="13">custo aproximado</text>
+  </g>
+  <rect x="270" y="270" width="600" height="330" rx="8" fill="white" stroke="#d7d2c8"/>
+  <text x="294" y="306" fill="#121412" font-family="Inter, Arial" font-size="20" font-weight="700">Produtos recentes</text>
+  <line x1="294" y1="334" x2="846" y2="334" stroke="#ded8ce"/>
+  <text x="294" y="368" fill="#121412" font-family="Inter, Arial" font-size="15">Caderno Universitario</text>
+  <text x="730" y="368" fill="#087d50" font-family="Inter, Arial" font-size="15">ok</text>
+  <text x="294" y="418" fill="#121412" font-family="Inter, Arial" font-size="15">Cafe Premium 500g</text>
+  <text x="730" y="418" fill="#a46a00" font-family="Inter, Arial" font-size="15">baixo</text>
+  <text x="294" y="468" fill="#121412" font-family="Inter, Arial" font-size="15">Garrafa Termica 1L</text>
+  <text x="730" y="468" fill="#9e2a2b" font-family="Inter, Arial" font-size="15">zerado</text>
+  <rect x="900" y="270" width="310" height="330" rx="8" fill="white" stroke="#d7d2c8"/>
+  <text x="924" y="306" fill="#121412" font-family="Inter, Arial" font-size="20" font-weight="700">WhatsApp operacional</text>
+  <rect x="924" y="338" width="250" height="62" rx="8" fill="#edf8f1"/>
+  <text x="942" y="363" fill="#121412" font-family="Inter, Arial" font-size="13">Saiu 10 cadernos agora</text>
+  <text x="942" y="384" fill="#087d50" font-family="Inter, Arial" font-size="12">Movimentacao registrada</text>
+  <rect x="924" y="420" width="250" height="62" rx="8" fill="#f7f4ee"/>
+  <text x="942" y="445" fill="#121412" font-family="Inter, Arial" font-size="13">Quanto tem de cafe?</text>
+  <text x="942" y="466" fill="#087d50" font-family="Inter, Arial" font-size="12">Saldo atual: 12 unidades</text>
+</svg>
