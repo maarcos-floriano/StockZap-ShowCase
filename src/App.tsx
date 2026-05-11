@@ -15,6 +15,7 @@ import { SupportPage } from "./pages/SupportPage";
 import { AdminPage } from "./pages/AdminPage";
 import { BillingPage } from "./pages/BillingPage";
 import { ResetPasswordPage } from "./pages/ResetPasswordPage";
+import { LandingPage } from "./pages/LandingPage";
 import { apiRequest, getStoredToken, login, setStoredToken } from "./services/api";
 import { User } from "./types";
 
@@ -57,6 +58,10 @@ export default function App() {
     return <div className="loading-screen">Preparando o painel...</div>;
   }
 
+  if (window.location.pathname === "/") {
+    return <LandingPage />;
+  }
+
   if (window.location.pathname === "/reset-password") {
     return <ResetPasswordPage />;
   }
@@ -72,7 +77,7 @@ export default function App() {
   return (
     <Routes>
       <Route element={<Layout user={user} onLogout={handleLogout} />}>
-        <Route path="/" element={user.role === "PLATFORM_ADMIN" ? <AdminPage /> : <DashboardPage />} />
+        <Route path="/dashboard" element={user.role === "PLATFORM_ADMIN" ? <AdminPage /> : <DashboardPage />} />
         <Route path="/products" element={<ProductsPage />} />
         <Route path="/movements" element={<MovementsPage />} />
         <Route path="/alerts" element={<AlertsPage />} />
@@ -84,7 +89,7 @@ export default function App() {
         <Route path="/billing" element={<BillingPage />} />
         {user.role === "PLATFORM_ADMIN" ? <Route path="/admin" element={<AdminPage />} /> : null}
       </Route>
-      <Route path="*" element={<Navigate to={user.role === "PLATFORM_ADMIN" ? "/admin" : "/"} replace />} />
+      <Route path="*" element={<Navigate to={user.role === "PLATFORM_ADMIN" ? "/admin" : "/dashboard"} replace />} />
     </Routes>
   );
 }

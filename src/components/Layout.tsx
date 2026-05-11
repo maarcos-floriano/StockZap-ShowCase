@@ -24,7 +24,7 @@ type Props = {
 };
 
 const NAV_ITEMS = [
-  { to: "/", label: "Dashboard", icon: ChartColumn },
+  { to: "/dashboard", label: "Dashboard", icon: ChartColumn },
   { to: "/products", label: "Produtos", icon: Boxes },
   { to: "/movements", label: "Movimentacoes", icon: PackagePlus },
   { to: "/alerts", label: "Alertas", icon: CircleAlert },
@@ -78,7 +78,7 @@ export function Layout({ user, onLogout }: Props) {
               <NavLink
                 key={item.to}
                 to={item.to}
-                end={item.to === "/"}
+                end={item.to === "/dashboard"}
                 className={({ isActive }) => `sidebar__link ${isActive ? "active" : ""}`}
               >
                 <Icon size={16} />
